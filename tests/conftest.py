@@ -83,6 +83,9 @@ def eligibility_client():
 
 @pytest.fixture(scope="session", autouse=True)
 def upload_consumer_mapping_once():
+    if os.getenv("UNIT_TEST_ONLY", "").lower() == "true":
+        logger.info("Skipping consumer mapping upload for unit-test-only run")
+        return
     upload_consumer_mapping_file_to_s3(test_config.CONSUMER_MAPPING_FILE)
 
 

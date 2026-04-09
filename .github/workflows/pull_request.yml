@@ -36,3 +36,31 @@ jobs:
       id: "Run during opened pull request"
       github_tag: ${{ github.event.pull_request.head.ref }}
     secrets: inherit
+
+  error_handling_utils_changes:
+    if: >-
+      (github.event_name == 'pull_request' && github.event.pull_request.user.login != 'dependabot[bot]') ||
+      (github.event_name == 'pull_request_target' && github.event.pull_request.user.login == 'dependabot[bot]' && github.event.pull_request.head.repo.full_name == github.repository)
+    runs-on: ubuntu-latest
+    outputs:
+      should_run: ${{ steps.filter.outputs.error_handling_utils }}
+    steps:
+      - name: Detect relevant changes
+        id: filter
+        uses: dorny/paths-filter@de90cc6fb38fc0963ad72b210f1f284cd68cea36
+        with:
+          filters: |
+            error_handling_utils:
+              - 'tests/test_error_handling_utils.py'
+              - 'utils/data_helper.py'
+              - 'utils/dynamo_helper.py'
+              - 'utils/eligibility_api_client.py'
+              - 'tests/performance_tests/validate_inputs.py'
+
+  error_handling_utils_tests:
+    if: >-
+      needs.error_handling_utils_changes.outputs.should_run == 'true' &&
+      ((github.event_name == 'pull_request' && github.event.pull_request.user.login != 'dependabot[bot]') ||
+      (github.event_name == 'pull_request_target' && github.event.pull_request.user.login == 'dependabot[bot]' && github.event.pull_request.head.repo.full_name == github.repository))
+    needs: error_handling_utils_changes
+    uses: ./.github/workflows/error_handling_utils_tests.yml

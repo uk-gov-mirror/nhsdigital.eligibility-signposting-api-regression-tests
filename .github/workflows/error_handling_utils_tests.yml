@@ -1,0 +1,33 @@
+name: Error Handling Utils Tests
+
+on:
+  workflow_call:
+    inputs:
+      environment:
+        description: "Environment to run tests against"
+        type: string
+        required: false
+        default: "dev"
+
+jobs:
+  error_handling_utils_tests:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Checkout code
+        uses: actions/checkout@v4
+
+      - name: Set up Python
+        uses: actions/setup-python@v5
+        with:
+          python-version: '3.13'
+
+      - name: Install dependencies
+        run: |
+          python -m pip install --upgrade pip
+          pip install pytest pyyaml requests boto3 flask jinja2 lxml werkzeug six python-dotenv
+
+      - name: Run error handling utils tests
+        env:
+          UNIT_TEST_ONLY: "true"
+          ENVIRONMENT: ${{ inputs.environment }}
+        run: pytest --env="$ENVIRONMENT" tests/test_error_handling_utils.py
