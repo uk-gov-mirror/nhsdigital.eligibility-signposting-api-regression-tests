@@ -1,0 +1,30 @@
+{
+    "meta": {
+        "lastUpdated": "2026-04-08T15:08:26.396160+00:00"
+    },
+    "processedSuggestions": [
+        {
+            "actions": [
+                {
+                    "actionCode": "BookNBS",
+                    "actionType": "InfoText",
+                    "description": "Eligible to book",
+                    "urlLabel": "",
+                    "urlLink": ""
+                }
+            ],
+            "condition": "FLU",
+            "eligibilityCohorts": [
+                {
+                    "cohortCode": "care_home_residents",
+                    "cohortStatus": "Actionable",
+                    "cohortText": "live in a care home for older adults"
+                }
+            ],
+            "status": "Actionable",
+            "statusText": "You should have the Flu vaccine",
+            "suitabilityRules": []
+        }
+    ],
+    "responseId": "1a4b267e-2a91-4874-8390-06e3f1e5dc1d"
+}

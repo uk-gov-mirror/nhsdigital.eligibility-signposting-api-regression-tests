@@ -23,6 +23,10 @@
             "Description": "RSV Ongoing for NBS"
         },
         {
+            "CampaignConfigID": "b21cff69-a2c7-4e78-a514-ce067c09df0c",
+            "Description": "FLU Ongoing for NBS"
+        },
+        {
             "CampaignConfigID": "NBS_Campaign_Config_ID_RSV",
             "Description": "RSV Ongoing for NBS"
         },
@@ -33,10 +37,6 @@
         {
             "CampaignConfigID": "NBS_Campaign_Config_ID_COVID_ACTIVE",
             "Description": "COVID Ongoing for NBS"
-        },
-        {
-            "CampaignConfigID": "NBS_Campaign_Config_ID_FLU",
-            "Description": "FLU Ongoing for NBS"
         },
         {
             "CampaignConfigID": "VITA_NBS_Campaign_Config_ID_COVID",

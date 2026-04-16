@@ -1,0 +1,42 @@
+{
+    "meta": {
+        "lastUpdated": "2026-04-09T14:45:16.739724+00:00"
+    },
+    "processedSuggestions": [
+        {
+            "actions": [],
+            "condition": "FLU",
+            "eligibilityCohorts": [
+                {
+                    "cohortCode": "flu_age_65+",
+                    "cohortStatus": "NotEligible",
+                    "cohortText": "are not aged 65 or over (including those who will be 65 by 31 March 2027)"
+                },
+                {
+                    "cohortCode": "flu_age_2to3",
+                    "cohortStatus": "NotEligible",
+                    "cohortText": "are not aged 2 or 3 years (born between 1 September 2022 and 31 August 2024)"
+                },
+                {
+                    "cohortCode": "flu_school_age",
+                    "cohortStatus": "NotEligible",
+                    "cohortText": "are not of school age (Reception to Year 11)"
+                },
+                {
+                    "cohortCode": "flu_clinical_risk",
+                    "cohortStatus": "NotEligible",
+                    "cohortText": "do not have a weakened immune system because of a health condition or treatment"
+                },
+                {
+                    "cohortCode": "care_home_residents",
+                    "cohortStatus": "NotEligible",
+                    "cohortText": "do not live in a care home for older adults"
+                }
+            ],
+            "status": "NotEligible",
+            "statusText": "We do not believe you can have it",
+            "suitabilityRules": []
+        }
+    ],
+    "responseId": "00b3b5b8-1b57-4e37-b497-27ff574f5933"
+}

@@ -6,11 +6,11 @@
         },
         {
             "CampaignConfigID": "VITA_Campaign_Config_ID_COVID",
-            "Description": "RSV Ongoing for My Vaccines"
+            "Description": "COVID Ongoing for My Vaccines"
         },
         {
             "CampaignConfigID": "VITA_Campaign_Config_ID_FLU",
-            "Description": "RSV Ongoing for My Vaccines"
+            "Description": "FLU Ongoing for My Vaccines"
         },
         {
             "CampaignConfigID": "VITA_NBS_Campaign_Config_ID_COVID",
@@ -23,8 +23,12 @@
             "Description": "RSV Ongoing for NBS"
         },
         {
+            "CampaignConfigID": "b21cff69-a2c7-4e78-a514-ce067c09df0c",
+            "Description": "FLU Ongoing for NBS"
+        },
+        {
             "CampaignConfigID": "NBS_Campaign_Config_ID_RSV",
-            "Description": "RSV Ongoing for NBS"
+            "Description": "RSV Test Config for NBS"
         },
         {
             "CampaignConfigID": "NBS_Campaign_Config_ID_COVID",
@@ -36,7 +40,7 @@
         },
         {
             "CampaignConfigID": "NBS_Campaign_Config_ID_FLU",
-            "Description": "FLU Ongoing for NBS"
+            "Description": "Flu for NBS Story Tests"
         },
         {
             "CampaignConfigID": "VITA_NBS_Campaign_Config_ID_COVID",

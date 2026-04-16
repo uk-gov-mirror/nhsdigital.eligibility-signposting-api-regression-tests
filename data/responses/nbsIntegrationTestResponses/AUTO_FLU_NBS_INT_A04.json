@@ -1,0 +1,37 @@
+{
+    "meta": {
+        "lastUpdated": "2026-04-08T15:28:30.494332+00:00"
+    },
+    "processedSuggestions": [
+        {
+            "actions": [
+                {
+                    "actionCode": "BookNBS",
+                    "actionType": "InfoText",
+                    "description": "Eligible to book",
+                    "urlLabel": "",
+                    "urlLink": ""
+                },
+                {
+                    "actionCode": "AdditionalDoseRequired",
+                    "actionType": "DataValue",
+                    "description": "Yes",
+                    "urlLabel": "",
+                    "urlLink": ""
+                }
+            ],
+            "condition": "FLU",
+            "eligibilityCohorts": [
+                {
+                    "cohortCode": "flu_clinical_risk",
+                    "cohortStatus": "Actionable",
+                    "cohortText": "have a weakened immune system because of a health condition or treatment"
+                }
+            ],
+            "status": "Actionable",
+            "statusText": "You should have the Flu vaccine",
+            "suitabilityRules": []
+        }
+    ],
+    "responseId": "20d8ca03-5fc6-4d4d-ba22-88d4dfc9940b"
+}

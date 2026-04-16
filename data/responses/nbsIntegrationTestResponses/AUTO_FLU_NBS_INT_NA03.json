@@ -1,0 +1,30 @@
+{
+    "meta": {
+        "lastUpdated": "2026-04-10T14:40:32.374213+00:00"
+    },
+    "processedSuggestions": [
+        {
+            "actions": [
+                {
+                    "actionCode": "DateOfLastVaccination",
+                    "actionType": "DataValue",
+                    "description": "<<NBSDATE_DAY_-10>>",
+                    "urlLabel": "",
+                    "urlLink": ""
+                }
+            ],
+            "condition": "FLU",
+            "eligibilityCohorts": [],
+            "status": "NotActionable",
+            "statusText": "You should have the Flu vaccine",
+            "suitabilityRules": [
+                {
+                    "ruleCode": "AlreadyVaccinated",
+                    "ruleText": "Vaccinated within the current campaign and aged 9 or over",
+                    "ruleType": "S"
+                }
+            ]
+        }
+    ],
+    "responseId": "d34755dd-98f5-42ec-89ae-61a79f73e9c1"
+}

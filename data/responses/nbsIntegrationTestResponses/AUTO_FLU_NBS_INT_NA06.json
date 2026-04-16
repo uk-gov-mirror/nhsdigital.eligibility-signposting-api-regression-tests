@@ -1,0 +1,23 @@
+{
+    "meta": {
+        "lastUpdated": "2026-04-12T20:43:39.364882+00:00"
+    },
+    "processedSuggestions": [
+        {
+            "actions": [],
+            "condition": "FLU",
+            "eligibilityCohorts": [
+                {
+                    "cohortCode": "flu_school_age",
+                    "cohortStatus": "NotActionable",
+                    "cohortText": "are of school age (Reception to Year 11)"
+                }
+            ],
+            "status": "NotActionable",
+            "statusText": "You should have the Flu vaccine",
+            "suitabilityRules": [{"ruleCode": "SchoolAge",
+                                                 "ruleText": "Will be vaccinated at school through a School Age Immunisation Service",
+                                                 "ruleType": "S"}]}
+    ],
+    "responseId": "e71fa8e5-19aa-47b1-89eb-4ca641a91fe6"
+}

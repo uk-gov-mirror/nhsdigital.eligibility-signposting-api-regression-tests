@@ -1,0 +1,35 @@
+{
+    "meta": {
+        "lastUpdated": "2026-04-08T15:07:38.774217+00:00"
+    },
+    "processedSuggestions": [
+        {
+            "actions": [
+                {
+                    "actionCode": "BookNBS",
+                    "actionType": "InfoText",
+                    "description": "Eligible to book",
+                    "urlLabel": "",
+                    "urlLink": ""
+                }
+            ],
+            "condition": "FLU",
+            "eligibilityCohorts": [
+                {
+                    "cohortCode": "flu_age_65+",
+                    "cohortStatus": "Actionable",
+                    "cohortText": "are aged 65 or over (including those who will be 65 by 31 March 2027)"
+                },
+                {
+                    "cohortCode": "flu_clinical_risk",
+                    "cohortStatus": "Actionable",
+                    "cohortText": "have a weakened immune system because of a health condition or treatment"
+                }
+            ],
+            "status": "Actionable",
+            "statusText": "You should have the Flu vaccine",
+            "suitabilityRules": []
+        }
+    ],
+    "responseId": "6c8e3952-fa15-4f06-93bc-3024321d3b90"
+}

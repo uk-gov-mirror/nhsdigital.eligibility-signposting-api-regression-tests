@@ -1,0 +1,36 @@
+{
+    "meta": {
+        "lastUpdated": "2026-04-12T20:29:05.109710+00:00"
+    },
+    "processedSuggestions": [
+        {
+            "actions": [
+                {
+                    "actionCode": "FutureBookingDate",
+                    "actionType": "DataValue",
+                    "description": "<<NBSDATE_DAY_14>>",
+                    "urlLabel": "",
+                    "urlLink": ""
+                }
+            ],
+            "condition": "FLU",
+            "eligibilityCohorts": [
+                {
+                    "cohortCode": "flu_clinical_risk",
+                    "cohortStatus": "NotActionable",
+                    "cohortText": "have a weakened immune system because of a health condition or treatment"
+                }
+            ],
+            "status": "NotActionable",
+            "statusText": "You should have the Flu vaccine",
+            "suitabilityRules": [
+                {
+                    "ruleCode": "FutureBookingNBS",
+                    "ruleText": "Has a future booking on NBS",
+                    "ruleType": "S"
+                }
+            ]
+        }
+    ],
+    "responseId": "7ace823d-5617-4b62-b894-653018fee568"
+}

@@ -1,0 +1,36 @@
+{
+    "meta": {
+        "lastUpdated": "2026-04-09T14:34:32.617588+00:00"
+    },
+    "processedSuggestions": [
+        {
+            "actions": [
+                {
+                    "actionCode": "DateOfLastVaccination",
+                    "actionType": "DataValue",
+                    "description": "<<NBSDATE_DAY_-50>>",
+                    "urlLabel": "",
+                    "urlLink": ""
+                }
+            ],
+            "condition": "FLU",
+            "eligibilityCohorts": [
+                {
+                    "cohortCode": "flu_clinical_risk",
+                    "cohortStatus": "NotActionable",
+                    "cohortText": "have a weakened immune system because of a health condition or treatment"
+                }
+            ],
+            "status": "NotActionable",
+            "statusText": "You should have the Flu vaccine",
+            "suitabilityRules": [
+                {
+                    "ruleCode": "AlreadyVaccinated",
+                    "ruleText": "Vaccinated within the current campaign and aged 9 or over",
+                    "ruleType": "S"
+                }
+            ]
+        }
+    ],
+    "responseId": "74bc758e-013e-4e4a-890c-08dfedeeead9"
+}

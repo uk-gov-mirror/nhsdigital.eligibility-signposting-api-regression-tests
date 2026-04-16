@@ -1,0 +1,36 @@
+{
+    "scenario_name": "FLU - NBS Integration - A04 - Actionable - Additional Dose Required",
+    "request_headers": {
+        "NHSE-Product-ID": "P.XWA-VFF",
+        "nhsd-End-User-Organisation-ods": "elid_automation"
+    },
+    "queryParams": {
+        "conditions": "flu"
+    },
+    "config_filenames": [
+        "NBS_Flu_Config_AutumnWinter2026_v0.6WIP.json"
+    ],
+    "data": [
+        {
+            "NHS_NUMBER": "9999971504",
+            "ATTRIBUTE_TYPE": "PERSON",
+            "DATE_OF_BIRTH": "<<DATE_AGE_9-TOMORROW>>"
+        },
+        {
+            "NHS_NUMBER": "9999971504",
+            "ATTRIBUTE_TYPE": "COHORTS",
+            "COHORT_MEMBERSHIPS": [
+                {
+                    "COHORT_LABEL": "flu_immunosuppression",
+                    "DATE_JOINED": "20240101"
+                }
+            ]
+        },
+        {
+            "NHS_NUMBER": "9999971504",
+            "ATTRIBUTE_TYPE": "FLU",
+            "LAST_SUCCESSFUL_DATE": "<<DATE_DAY_-29>>",
+            "SUCCESSFUL_PROCEDURE_COUNT": "1"
+        }
+    ]
+}

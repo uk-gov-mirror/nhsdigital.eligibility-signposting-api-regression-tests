@@ -1,0 +1,30 @@
+{
+    "meta": {
+        "lastUpdated": "<ignored>"
+    },
+    "processedSuggestions": [
+        {
+            "actions": [
+                {
+                    "actionCode": "AdditionalDoseRequired",
+                    "actionType": "DataValue",
+                    "description": "Maybe",
+                    "urlLabel": "",
+                    "urlLink": ""
+                }
+            ],
+            "condition": "FLU",
+            "eligibilityCohorts": [],
+            "status": "NotActionable",
+            "statusText": "You should have the Flu vaccine",
+            "suitabilityRules": [
+                {
+                    "ruleCode": "MayRequireAdditionalDose",
+                    "ruleText": "Already vaccinated but may require an additional dose if a carer or live with someone who is immunosuppressed",
+                    "ruleType": "S"
+                }
+            ]
+        }
+    ],
+    "responseId": "<ignored>"
+}

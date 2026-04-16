@@ -1,0 +1,50 @@
+{
+    "meta": {
+        "lastUpdated": "2026-04-09T14:45:16.739724+00:00"
+    },
+    "processedSuggestions": [
+        {
+            "actions": [
+                {
+                    "actionCode": "DateOfLastVaccination",
+                    "actionType": "DataValue",
+                    "description": "<<NBSDATE_DAY_-27>>",
+                    "urlLabel": "",
+                    "urlLink": ""
+                },
+                {
+                    "actionCode": "DateOfNextEarliestVaccination",
+                    "actionType": "DataValue",
+                    "description": "<<NBSDATE_DAY_2>>",
+                    "urlLabel": "",
+                    "urlLink": ""
+                },
+                {
+                    "actionCode": "AdditionalDoseRequired",
+                    "actionType": "DataValue",
+                    "description": "Yes",
+                    "urlLabel": "",
+                    "urlLink": ""
+                }
+            ],
+            "condition": "FLU",
+            "eligibilityCohorts": [
+                {
+                    "cohortCode": "flu_clinical_risk",
+                    "cohortStatus": "NotActionable",
+                    "cohortText": "have a weakened immune system because of a health condition or treatment"
+                }
+            ],
+            "status": "NotActionable",
+            "statusText": "You should have the Flu vaccine",
+            "suitabilityRules": [
+                {
+                    "ruleCode": "TooClose",
+                    "ruleText": "Additional dose required but it is too closer to previous dose",
+                    "ruleType": "S"
+                }
+            ]
+        }
+    ],
+    "responseId": "00b3b5b8-1b57-4e37-b497-27ff574f5928"
+}
