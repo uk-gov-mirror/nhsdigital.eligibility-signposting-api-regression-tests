@@ -1,6 +1,6 @@
 {
     "CampaignConfig": {
-        "ID": "NBS_Campaign_Config_ID_COVID",
+        "ID": "3ecb346g-45ea-4g0d-8e2e-9g2feb1e46d0",
         "Version": 1,
         "Name": "EliD NBS COVID-19 campaign config Release 1",
         "Type": "V",
@@ -43,8 +43,8 @@
                 },
                 "IterationCohorts": [
                     {
-                        "CohortLabel": "covid_75+_Spring2026",
-                        "CohortGroup": "covid_age",
+                        "CohortLabel": "covid_75+_spring2026",
+                        "CohortGroup": "age",
                         "PositiveDescription": "are aged 75 or over (including those who will be 75 by 30 June 2026)",
                         "NegativeDescription": "are not aged 75 or over by 30 June 2026",
                         "Priority": 10,
@@ -52,7 +52,7 @@
                     },
                     {
                         "CohortLabel": "covid_16+_immunosuppression",
-                        "CohortGroup": "covid_clinical_risk",
+                        "CohortGroup": "clinical_risk",
                         "PositiveDescription": "have a weakened immune system because of a health condition or treatment",
                         "NegativeDescription": "do not have a weakened immune system because of a health condition or treatment",
                         "Priority": 20,
@@ -60,7 +60,7 @@
                     },
                     {
                         "CohortLabel": "covid_under16_immunosuppression",
-                        "CohortGroup": "covid_clinical_risk",
+                        "CohortGroup": "clinical_risk",
                         "PositiveDescription": "have a weakened immune system because of a health condition or treatment",
                         "NegativeDescription": "do not have a weakened immune system because of a health condition or treatment",
                         "Priority": 30,
@@ -76,7 +76,7 @@
                     },
                     {
                         "CohortLabel": "elid_all_people",
-                        "CohortGroup": "magic_cohort",
+                        "CohortGroup": "virtual_cohort",
                         "PositiveDescription": "",
                         "NegativeDescription": "",
                         "Priority": 50,
@@ -117,7 +117,7 @@
                         "AttributeName": "DATE_OF_BIRTH",
                         "Operator": ">=",
                         "Comparator": "19510701",
-                        "CohortLabel": "covid_75+_Spring2026"
+                        "CohortLabel": "covid_75+_spring2026"
                     },
                     {
                         "Type": "F",
@@ -128,7 +128,7 @@
                         "AttributeTarget": "COVID",
                         "AttributeLevel": "TARGET",
                         "AttributeName": "LAST_SUCCESSFUL_DATE",
-                        "CohortLabel": "covid_75+_Spring2026,covid_16+_immunosuppression,covid_under16_immunosuppression,care_home_residents_older_adults",
+                        "CohortLabel": "covid_75+_spring2026,covid_16+_immunosuppression,covid_under16_immunosuppression,care_home_residents_older_adults",
                         "Priority": 140
                     },
                     {
@@ -199,7 +199,7 @@
                         "AttributeLevel": "COHORT",
                         "AttributeName": "COHORT_LABEL",
                         "Operator": "MemberOf",
-                        "Comparator": "covid_75+_Spring2026,covid_16+_immunosuppression,covid_under16_immunosuppression,care_home_residents_older_adults",
+                        "Comparator": "covid_75+_spring2026,covid_16+_immunosuppression,covid_under16_immunosuppression,care_home_residents_older_adults",
                         "RuleStop": "Y"
                     },
                     {

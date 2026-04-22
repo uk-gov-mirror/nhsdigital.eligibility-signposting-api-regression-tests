@@ -16,7 +16,7 @@
             "condition": "RSV",
             "eligibilityCohorts": [
                 {
-                    "cohortCode": "rsv_age",
+                    "cohortCode": "age",
                     "cohortStatus": "NotActionable",
                     "cohortText": "are aged 75 or over"
                 }

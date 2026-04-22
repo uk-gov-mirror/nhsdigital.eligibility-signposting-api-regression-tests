@@ -16,7 +16,7 @@
             "condition": "RSV",
             "eligibilityCohorts": [
                 {
-                    "cohortCode": "rsv_care_home_residents",
+                    "cohortCode": "care_home_residents",
                     "cohortStatus": "Actionable",
                     "cohortText": "live in a care home for older adults"
                 }

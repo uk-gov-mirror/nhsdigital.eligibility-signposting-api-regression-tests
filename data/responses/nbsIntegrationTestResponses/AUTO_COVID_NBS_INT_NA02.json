@@ -23,7 +23,7 @@
             "condition": "COVID",
             "eligibilityCohorts": [
                 {
-                    "cohortCode": "covid_clinical_risk",
+                    "cohortCode": "clinical_risk",
                     "cohortStatus": "NotActionable",
                     "cohortText": "have a weakened immune system because of a health condition or treatment"
                 }

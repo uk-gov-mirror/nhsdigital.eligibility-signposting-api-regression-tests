@@ -8,12 +8,12 @@
             "condition": "COVID",
             "eligibilityCohorts": [
                 {
-                    "cohortCode": "covid_age",
+                    "cohortCode": "age",
                     "cohortStatus": "NotEligible",
                     "cohortText": "are not aged 75 or over by 30 June 2026"
                 },
                 {
-                    "cohortCode": "covid_clinical_risk",
+                    "cohortCode": "clinical_risk",
                     "cohortStatus": "NotEligible",
                     "cohortText": "do not have a weakened immune system because of a health condition or treatment"
                 },

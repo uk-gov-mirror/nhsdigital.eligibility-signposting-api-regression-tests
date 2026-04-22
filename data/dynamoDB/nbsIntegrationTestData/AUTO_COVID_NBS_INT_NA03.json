@@ -5,7 +5,7 @@
         "nhsd-End-User-Organisation-ods": "elid_automation"
     },
     "config_filenames": [
-        "NBS_COVID_Config_Spring2026_v0.5WIP.json"
+        "NBS_COVID_Config_Spring2026_v1.1.json"
     ],
     "data": [
         {
@@ -17,7 +17,7 @@
         {
             "NHS_NUMBER": "9454350900",
             "ATTRIBUTE_TYPE": "COVID",
-            "LAST_SUCCESSFUL_DATE": "<<DATE_DAY_-92>>"
+            "LAST_SUCCESSFUL_DATE": "<<DATE_DAY_-50>>"
         },
         {
             "NHS_NUMBER": "9454350900",

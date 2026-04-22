@@ -16,12 +16,12 @@
             "condition": "RSV",
             "eligibilityCohorts": [
                 {
-                    "cohortCode": "rsv_age",
+                    "cohortCode": "age",
                     "cohortStatus": "NotEligible",
                     "cohortText": "are not aged 75 or over"
                 },
                 {
-                    "cohortCode": "rsv_care_home_residents",
+                    "cohortCode": "care_home_residents",
                     "cohortStatus": "NotEligible",
                     "cohortText": "do not live in a care home for older adults"
                 }

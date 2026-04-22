@@ -16,7 +16,7 @@
             "condition": "COVID",
             "eligibilityCohorts": [
                 {
-                    "cohortCode": "covid_age",
+                    "cohortCode": "age",
                     "cohortStatus": "NotActionable",
                     "cohortText": "are aged 75 or over (including those who will be 75 by 30 June 2026)"
                 }

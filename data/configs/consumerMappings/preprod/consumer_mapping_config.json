@@ -19,7 +19,7 @@
     ],
     "P.XWA-VFF": [
         {
-            "CampaignConfigID": "7fcb742b-45fa-4w0d-8f2f-9c2efb1f46d1",
+            "CampaignConfigID": "7fcb742b-43fa-4a0d-8f2f-9c2efb1f46d1",
             "Description": "RSV Ongoing for NBS"
         },
         {
@@ -27,12 +27,16 @@
             "Description": "FLU Ongoing for NBS"
         },
         {
+            "CampaignConfigID": "3ecb346g-45ea-4g0d-8e2e-9g2feb1e46d0",
+            "Description": "COVID Ongoing for NBS"
+        },
+        {
             "CampaignConfigID": "NBS_Campaign_Config_ID_RSV",
-            "Description": "RSV Ongoing for NBS"
+            "Description": "RSV Test for NBS"
         },
         {
             "CampaignConfigID": "NBS_Campaign_Config_ID_COVID",
-            "Description": "COVID Ongoing for NBS"
+            "Description": "COVID Test Config for NBS"
         },
         {
             "CampaignConfigID": "NBS_Campaign_Config_ID_COVID_ACTIVE",
