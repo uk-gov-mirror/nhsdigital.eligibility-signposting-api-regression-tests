@@ -1,0 +1,36 @@
+{
+    "meta": {
+        "lastUpdated": "2026-04-29T15:18:46.445394+00:00"
+    },
+    "processedSuggestions": [
+        {
+            "actions": [
+                {
+                    "actionCode": "DEFAULT_NOTACTIONABLE_ExternalRoutingCode",
+                    "actionType": "DEFAULT_NOTACTIONABLE_UrlLabel",
+                    "description": "DEFAULT_NOTACTIONABLE_ActionDescription",
+                    "urlLabel": "DEFAULT_NOTACTIONABLE_UrlLabel",
+                    "urlLink": "https://www.nhs.uk/default_url/"
+                }
+            ],
+            "condition": "COVID",
+            "eligibilityCohorts": [
+                {
+                    "cohortCode": "cohort_1_group",
+                    "cohortStatus": "NotActionable",
+                    "cohortText": "are in cohort 1 group"
+                }
+            ],
+            "status": "NotActionable",
+            "statusText": "NotActionable - Iteration Status Text",
+            "suitabilityRules": [
+                {
+                    "ruleCode": "TriggerSRuleViaICB_2",
+                    "ruleText": "You have been made NotActionable by this S other rule",
+                    "ruleType": "S"
+                }
+            ]
+        }
+    ],
+    "responseId": "6aec81b4-3c2c-48dd-a1cd-cb11d036b812"
+}

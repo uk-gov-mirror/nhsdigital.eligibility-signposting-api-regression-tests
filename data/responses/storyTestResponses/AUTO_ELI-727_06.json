@@ -1,0 +1,22 @@
+{
+    "meta": {
+        "lastUpdated": "2026-04-29T15:19:40.152819+00:00"
+    },
+    "processedSuggestions": [
+        {
+            "actions": [],
+            "condition": "COVID",
+            "eligibilityCohorts": [
+                {
+                    "cohortCode": "cohort_1_group",
+                    "cohortStatus": "NotEligible",
+                    "cohortText": "are NOT in cohort 1 group"
+                }
+            ],
+            "status": "NotEligible",
+            "statusText": "NotEligible - Iteration Status Text",
+            "suitabilityRules": []
+        }
+    ],
+    "responseId": "00bd9847-50cf-453b-a1dc-8a839cf5b68a"
+}

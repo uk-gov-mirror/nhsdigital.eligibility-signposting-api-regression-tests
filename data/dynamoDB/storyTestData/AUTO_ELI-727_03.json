@@ -1,0 +1,37 @@
+{
+    "scenario_name": "ELI-727 - NotEligible - Status Override - Default includeActions is Y",
+    "request_headers": {
+        "nhs-login-nhs-number": "9000072703",
+        "nhsd-End-User-Organisation-ods": "elid_automation_status_text_override"
+    },
+    "config_filenames": [
+        "AUTO_ELI-727.json"
+    ],
+    "data": [
+        {
+            "NHS_NUMBER": "9000072703",
+            "ATTRIBUTE_TYPE": "PERSON",
+            "DATE_OF_BIRTH": "20050101",
+            "ICB": "9000072703"
+        },
+        {
+            "NHS_NUMBER": "9000072703",
+            "ATTRIBUTE_TYPE": "COHORTS",
+            "COHORT_MEMBERSHIPS": [
+                {
+                    "COHORT_LABEL": "cohort_1",
+                    "DATE_JOINED": "20240101"
+                },
+                {
+                    "COHORT_LABEL": "covid_16+_immunosuppression",
+                    "DATE_JOINED": "20240101"
+                }
+            ]
+        },
+        {
+            "NHS_NUMBER": "9000072703",
+            "ATTRIBUTE_TYPE": "COVID",
+            "LAST_SUCCESSFUL_DATE": "20260413"
+        }
+    ]
+}

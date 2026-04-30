@@ -1,0 +1,28 @@
+{
+    "meta": {
+        "lastUpdated": "2026-04-29T15:15:27.191212+00:00"
+    },
+    "processedSuggestions": [
+        {
+            "actions": [],
+            "condition": "COVID",
+            "eligibilityCohorts": [
+                {
+                    "cohortCode": "cohort_1_group",
+                    "cohortStatus": "NotActionable",
+                    "cohortText": "are in cohort 1 group"
+                }
+            ],
+            "status": "NotActionable",
+            "statusText": "Status Text Override Not Actionable",
+            "suitabilityRules": [
+                {
+                    "ruleCode": "TriggerSRuleViaICB",
+                    "ruleText": "You have been made NotActionable by this S rule",
+                    "ruleType": "S"
+                }
+            ]
+        }
+    ],
+    "responseId": "d339397a-885c-483f-b7b0-09c3a263f3c3"
+}

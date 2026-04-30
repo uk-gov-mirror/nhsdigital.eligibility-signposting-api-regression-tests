@@ -1,0 +1,30 @@
+{
+    "meta": {
+        "lastUpdated": "2026-04-29T15:15:56.046604+00:00"
+    },
+    "processedSuggestions": [
+        {
+            "actions": [
+                {
+                    "actionCode": "OtherNormalAction",
+                    "actionType": "InfoText",
+                    "description": "Other Normal Action",
+                    "urlLabel": "",
+                    "urlLink": ""
+                }
+            ],
+            "condition": "COVID",
+            "eligibilityCohorts": [
+                {
+                    "cohortCode": "cohort_1_group",
+                    "cohortStatus": "NotEligible",
+                    "cohortText": "are NOT in cohort 1 group"
+                }
+            ],
+            "status": "NotEligible",
+            "statusText": "Status Text Override Not Eligible",
+            "suitabilityRules": []
+        }
+    ],
+    "responseId": "561ac455-51c3-48a7-b192-d06040b1939e"
+}

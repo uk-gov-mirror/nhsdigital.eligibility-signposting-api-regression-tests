@@ -1,0 +1,30 @@
+{
+    "meta": {
+        "lastUpdated": "2026-04-29T15:22:26.094821+00:00"
+    },
+    "processedSuggestions": [
+        {
+            "actions": [
+                {
+                    "actionCode": "DEFAULT_ACTIONABLE_ExternalRoutingCode",
+                    "actionType": "DEFAULT_ACTIONABLE__UrlLabel",
+                    "description": "DEFAULT_ACTIONABLE_ActionDescription",
+                    "urlLabel": "DEFAULT_ACTIONABLE__UrlLabel",
+                    "urlLink": "https://www.nhs.uk/default_url/"
+                }
+            ],
+            "condition": "COVID",
+            "eligibilityCohorts": [
+                {
+                    "cohortCode": "cohort_1_group",
+                    "cohortStatus": "Actionable",
+                    "cohortText": "are in cohort 1 group"
+                }
+            ],
+            "status": "Actionable",
+            "statusText": "You should have the COVID vaccine",
+            "suitabilityRules": []
+        }
+    ],
+    "responseId": "5a6b1a52-df43-4c20-804b-7a39bb67ccaa"
+}

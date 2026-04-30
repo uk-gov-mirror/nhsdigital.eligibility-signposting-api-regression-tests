@@ -1,0 +1,21 @@
+{
+    "meta": {
+        "lastUpdated": "2026-04-29T15:21:05.553562+00:00"
+    },
+    "processedSuggestions": [
+        {
+            "condition": "COVID",
+            "eligibilityCohorts": [
+                {
+                    "cohortCode": "cohort_1_group",
+                    "cohortStatus": "Actionable",
+                    "cohortText": "are in cohort 1 group"
+                }
+            ],
+            "status": "Actionable",
+            "statusText": "Actionable - Iteration Status Text",
+            "suitabilityRules": []
+        }
+    ],
+    "responseId": "f5c7621b-23f3-454e-9467-69e38cf8c069"
+}
