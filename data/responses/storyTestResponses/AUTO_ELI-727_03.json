@@ -22,7 +22,7 @@
                 }
             ],
             "status": "NotEligible",
-            "statusText": "Status Text Override Not Eligible",
+            "statusText": "Status Text Override Not Eligible - You had a vaccination on 2026-04-13",
             "suitabilityRules": []
         }
     ],

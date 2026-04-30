@@ -163,7 +163,7 @@
                     },
                     "STATUS_TEXT_OVERRIDE_NOT_ELIGIBLE": {
                         "ExternalRoutingCode": "StatusTextOverrideNotEligible",
-                        "ActionDescription": "Status Text Override Not Eligible",
+                        "ActionDescription": "Status Text Override Not Eligible - You had a vaccination on [[TARGET.COVID.LAST_SUCCESSFUL_DATE:DATE(%Y-%m-%d)]]",
                         "ActionType": "norender_StatusTextOverride",
                         "UrlLink": "https://www.nhs.uk/noteligible_overide/",
                         "UrlLabel": "noteligible_overide"
